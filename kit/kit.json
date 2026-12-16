@@ -1,0 +1,83 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "gta6-trophy-rarity-forecast-01",
+  "phase": "dev",
+  "bundle_sha256": "bc675240a88c0cd9c3f2d502e53fe68a51323ec18e50a06d26b1dbad04034230",
+  "dataset_sha256": null,
+  "harness_version": "harness@95a8fa337f2ee24d703cdcac423fea16ec9a39654c9c552640d674a2ecc73ead node v26.13.1",
+  "scorer_version": "scorer@5c16a5f7aadc154d1adfb21a051a6fe9a9b7c4118538abc0c60508c51c87fff8 program@339bad88b9781853321acc2d66fae5a9069d7413f305d4e26d60aa4f59636b79",
+  "pricing_rev": "6a262a9d0245fc1bb135c62775a6abd481aace3029ff2857a45310eb172ac899",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "016bd3205c4a3891289b4778dc9fa4029a2aa5af551d9f8b90c8340ac056042c",
+      "size": 89419
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "f95cf2e010c5e5fb84ee16b6508f82ded8a61c6772f7bfc16b1ef61e586a2c83",
+      "size": 15409767
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "bb6c30732dc3a41ce1f777770052e78656fe0b43b140d0c18eafd8328a385933",
+      "size": 59475
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "d0a03257db756318652d49bf8d7e81b202eb3c0e0094af8ea4852136876c579d",
+      "size": 17071
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "0bded1a40506859c3ebef2c426db0174e30e335ff6ba2e81b4a26d9da32c2faf",
+      "size": 17071
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "34e2d0984cbef69cb7f6e2931cd36200b806ae35f51a80e20a575c678852bb75",
+      "size": 2452622
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "626222bbb6d18b0506c8928df87fa3257a9bbeb7cfe24207fa824402c1284fb1",
+      "size": 85
+    },
+    {
+      "path": "input/NOTICE.txt",
+      "sha256": "8dc443d0aad54e612b7fb98640def5a12518bb4b42364f6b82a51a780a700d8f",
+      "size": 1454
+    },
+    {
+      "path": "input/p00.in",
+      "sha256": "0c0742f6b63258afd01f60187257497580dd74ec9238b2a080e514214e9d2015",
+      "size": 10578
+    },
+    {
+      "path": "input/p01.in",
+      "sha256": "fee9f3ff0f8252910e04d5ebd7c0f69bf44c6bc44fee1672830701c4b6fbbfd3",
+      "size": 10960
+    },
+    {
+      "path": "starter/LICENSE",
+      "sha256": "c31b3812c449f571742f26f51db65810331e15ca53b9ee492f739288da6c6d36",
+      "size": 1104
+    },
+    {
+      "path": "starter/main.py",
+      "sha256": "3e75b2407af87fd68bda9a67d00b07d48b44cbe9c55f6ceb2e7d3de8df0f0692",
+      "size": 4665
+    },
+    {
+      "path": "starter/main.ts",
+      "sha256": "11705ff9b239597f2c530fac93019df882f12fd5d29122f00b1e473feccc227d",
+      "size": 4296
+    }
+  ]
+}

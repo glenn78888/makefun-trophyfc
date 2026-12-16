@@ -1,0 +1,9 @@
+export PATH="/Users/a1/.nvm/versions/node/v22.20.0/bin:/Users/a1/.local/bin:/Users/a1/.local/share/uv/python/cpython-3.13-macos-aarch64-none/bin:$PATH"
+export W=/Users/a1/makefun-trophyfc
+export MAKEFUN_KIT=/Users/a1/makefun-trophyfc/kit
+export MAKEFUN_KEYPAIR=/Users/a1/makefun-cover/secrets/makefun-keypair.json
+export MAKEFUN_CREDENTIALS=/Users/a1/makefun-cover/secrets/credentials
+export MAKEFUN_ORIGIN=https://make.fun
+export REPO=/Users/a1/makefun-trophyfc-a
+export SLUG=gta6-trophy-rarity-forecast-01
+export SID=1f0554f6-5f75-4f29-8df7-4efd595e7537
